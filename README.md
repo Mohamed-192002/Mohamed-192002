@@ -7,7 +7,7 @@
   <a href="https://github.com/Mohamed-192002?tab=repositories">Browse repositories</a> · <a href="#technical-skills">Technical skills</a> · <a href="#experience">Experience</a>
 </p>
 
-I build .NET backends for web and mobile applications. My professional work includes school management systems, Saudi e-invoicing (ZATCA), and mobile push notifications.
+.NET Developer specializing in ASP.NET Core MVC, REST APIs, and SQL Server. Experienced in building scalable, secure applications and improving API performance. I apply SOLID principles, object-oriented programming, and design patterns to keep backend code maintainable.
 
 ## Featured projects
 
