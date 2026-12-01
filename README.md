@@ -1,23 +1,34 @@
-# Mohamed
+# Mohamed Abdelaziz Nosair
 
-**Software Engineer | .NET Developer**
+**Software Engineer | Backend .NET Developer**
 
-I build backend applications and REST APIs with C# and ASP.NET Core. In my projects, I use Clean Architecture to separate business rules from HTTP and database code, and use EF Core and SQL Server for persistence.
+I build ASP.NET Core MVC applications and REST APIs with C#, EF Core, and SQL Server. My work spans school management, inventory, billing, and mobile app backends, including integrations for Saudi e-invoicing and push notifications.
 
-## Featured projects
+## Professional experience
 
-### [Support Ticket Management API](https://github.com/Mohamed-192002/SupportTicketManagement)
+**Pioneers Solutions · Backend .NET Developer · Since February 2025**  
+Developed and maintained APIs and backend logic for eSchool, a school management platform with administrative tools and mobile apps for students, teachers, and parents. Implemented integrations for Saudi e-invoicing (ZATCA).
 
-A support workflow API that tracks tickets from creation to closure. Customers can view their own tickets, agents can manage assigned tickets and log time, and admins can track workload and resolution metrics.
+**El-Mahd Company · Backend .NET Developer · December 2023–January 2025**  
+Built ASP.NET Core MVC applications and APIs for hotel operations, real estate reservations and billing, and multi-branch repair operations with inventory and invoicing.
 
-**Technical highlights** · Role-based access, JWT authentication, activity auditing, and English and Arabic localization.
+**Freelance · Full-Stack .NET Developer**  
+Built a .NET 8 API connecting customers with tradespeople, with Firebase Cloud Messaging for mobile notifications. Developed an ASP.NET Core MVC application for recording daily work and calculating monthly wages.
 
-**Stack** · .NET 8, ASP.NET Core, EF Core, SQL Server
+## Featured GitHub projects
 
-### [Countries & Cities API](https://github.com/Mohamed-192002/CountriesCities)
+- [Support Ticket Management API](https://github.com/Mohamed-192002/SupportTicketManagement) — A .NET 8 API for ticket workflows, role-based access, time logging, and activity auditing, with English and Arabic localization.
+- [Countries & Cities API](https://github.com/Mohamed-192002/CountriesCities) — A .NET 10 REST API with EF Core, SQL Server, FluentValidation, paginated search, and Swagger documentation.
 
-A REST API for managing countries and their cities. It supports paginated search and preserves the country–city relationship by preventing deletion of countries that still have cities.
+## Technical skills
 
-**Technical highlights** · FluentValidation, centralized error responses, database-level pagination, and Swagger documentation.
+| Area | Technologies and practices |
+| --- | --- |
+| Backend | C#, ASP.NET Core MVC and Web API, LINQ, ASP.NET Core Identity, JWT, SignalR, gRPC |
+| Data | SQL Server, Entity Framework Core |
+| Architecture | Clean Architecture, Repository and Unit of Work patterns, Specification pattern, MediatR |
+| Integrations and reporting | Firebase Cloud Messaging, ZATCA e-invoicing, DevExpress Reporting |
 
-**Stack** · .NET 10, ASP.NET Core, EF Core, SQL Server
+## Education
+
+**Mathematics and Computer Science**, Faculty of Science, Menofia University · 2020–2024
