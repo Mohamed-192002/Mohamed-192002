@@ -1,14 +1,23 @@
-# Hi, I'm Mohamed
+# Mohamed
 
 **Software Engineer | .NET Developer**
 
-I build backend applications and REST APIs with C# and ASP.NET Core. My projects use Entity Framework Core and SQL Server, with clear separation between API, business logic, and persistence.
+I build backend applications and REST APIs with C# and ASP.NET Core. In my projects, I use Clean Architecture to separate business rules from HTTP and database code, and use EF Core and SQL Server for persistence.
 
-## Selected projects
+## Featured projects
 
-- [Support Ticket Management API](https://github.com/Mohamed-192002/SupportTicketManagement) — A .NET 8 API for managing support tickets, with role-based assignment, status tracking, time logging, and an activity history.
-- [Countries & Cities API](https://github.com/Mohamed-192002/CountriesCities) — A .NET 10 REST API for managing countries and cities, with input validation, pagination, and search.
+### [Support Ticket Management API](https://github.com/Mohamed-192002/SupportTicketManagement)
 
-## Technologies
+A support workflow API that tracks tickets from creation to closure. Customers can view their own tickets, agents can manage assigned tickets and log time, and admins can track workload and resolution metrics.
 
-C# · .NET · ASP.NET Core Web API · Entity Framework Core · SQL Server · Swagger / OpenAPI
+**Technical highlights** · Role-based access, JWT authentication, activity auditing, and English and Arabic localization.
+
+**Stack** · .NET 8, ASP.NET Core, EF Core, SQL Server
+
+### [Countries & Cities API](https://github.com/Mohamed-192002/CountriesCities)
+
+A REST API for managing countries and their cities. It supports paginated search and preserves the country–city relationship by preventing deletion of countries that still have cities.
+
+**Technical highlights** · FluentValidation, centralized error responses, database-level pagination, and Swagger documentation.
+
+**Stack** · .NET 10, ASP.NET Core, EF Core, SQL Server
