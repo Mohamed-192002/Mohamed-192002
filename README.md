@@ -7,7 +7,7 @@
   <a href="https://github.com/Mohamed-192002?tab=repositories">Browse repositories</a> · <a href="#technical-skills">Technical skills</a> · <a href="#experience">Experience</a>
 </p>
 
-.NET Developer specializing in ASP.NET Core MVC, REST APIs, and SQL Server. Experienced in building scalable, secure applications and improving API performance. I apply SOLID principles, object-oriented programming, and design patterns to keep backend code maintainable.
+.NET Developer with nearly three years of experience building scalable, secure, high-performance applications. I specialize in ASP.NET Core MVC and apply SOLID principles, object-oriented programming, and design patterns to build maintainable software. My experience includes optimizing REST APIs and managing SQL Server databases.
 
 ## Featured projects
 
